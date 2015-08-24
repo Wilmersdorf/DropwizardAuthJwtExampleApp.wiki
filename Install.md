@@ -3,5 +3,6 @@
 - Under Settings/Security in your android phone, allow install from unknown sources.
 - Minimum Android version is 4.1.1
 - Click on `dae_debug_2015_08_24.apk` to install.
+- The name of the app is `Dropwizard'.
 - The url should look something like `http://192.168.xxx.xx:8080` for localhost or `http://ec2-xx-x-xxx-xxx.eu-central-1.compute.amazonaws.com:8080` for AWS.
 - If the `dae.yml` in [DropwizardAuthJwtExample](https://github.com/Wilmersdorf/DropwizardAuthJwtExample) is not changed, the seed admin user is `admin@test.io` with password `adminpw`.
